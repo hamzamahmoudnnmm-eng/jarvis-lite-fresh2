@@ -66,7 +66,7 @@ def read_json(path, default):
 def read_model():
     try:
         with open(os.path.join(HOME, "model"), encoding="utf-8") as f:
-            return f.strip()
+            return f.read().strip()
     except OSError:
         return "qwen2.5:0.5b"
 
